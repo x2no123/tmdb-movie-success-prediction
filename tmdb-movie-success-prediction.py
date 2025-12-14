@@ -54,9 +54,9 @@ genre_vote_avg = df.groupby("main_genre")["vote_average"].mean().sort_values(asc
 
 plt.figure(figsize=(10,6))
 genre_vote_avg.plot(kind="bar")
-plt.title("Average Vote Average by Genre (Top 10)")
+plt.title("Average Rating by Genre (Top 10)")
 plt.xlabel("Genre")
-plt.ylabel("Average Vote Average")
+plt.ylabel("Average Rating")
 plt.xticks(rotation=45, ha="right")
 plt.tight_layout()
 plt.show()
